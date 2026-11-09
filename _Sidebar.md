@@ -1,4 +1,4 @@
 **Bards**
 
-- [Home](https://github.com/ProfessorFichte/Bards/wiki)]
-- [✨Spells](https://github.com/ProfessorFichte/Bards/wiki/%E2%9C%A8Spells)]
+- [Home](https://github.com/ProfessorFichte/Bards/wiki)
+- [✨Spells](https://github.com/ProfessorFichte/Bards/wiki/%E2%9C%A8Spells)
