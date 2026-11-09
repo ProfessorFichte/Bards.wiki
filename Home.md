@@ -6,4 +6,6 @@
 
 # 🎶 Welcome to the Bard's Wiki!
 
+This Project is powered by [Spell Engine](https://github.com/ZsoltMolnarrr/SpellEngine), for the technical details, check out the project.
+
 </center>
