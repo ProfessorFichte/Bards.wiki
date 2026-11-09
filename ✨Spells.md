@@ -1,4 +1,3 @@
-# ✨Spells
 **How do you cast the spells?**
 * Spells from the spell book need the book equipped in the Trinket / Curious Mod's spell book slot.
 * You need to have a weapon equipped, that can cast spells.
