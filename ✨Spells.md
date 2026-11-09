@@ -1,7 +1,14 @@
-**How do you cast the spells?**
+**How do you receive and cast the spells?**
 * Spells from the spell book need the book equipped in the Trinket / Curious Mod's spell book slot.
 * You need to have a weapon equipped, that can cast spells.
-* Songs are bound on Lyres or Lutes.
+* To get a spell book, find or craft a Spell Binding Table. 
+* You can find a Spell Binding Table in villages with the [Gazebos](https://curseforge.com/minecraft/mc-mods/gazebos) Mod.
+* Make sure to place 18 bookshelves around the Spell Binding Table.
+* Spell Scrolls with a single spell can be found in loot chests, they can be equipped or bound with lower XP- & Lapislazuli-cost on your spell book.
+* Rapiers have a Weapon Skill (Puncture) bound and Lyres and Lutes have some song-spells automatically bound on them.
+
+
+![Bard Spells](https://raw.githubusercontent.com/ProfessorFichte/Bards/1.21.1/.media/bard_spellbinding.png)
 
 **What does the Bard do?:**
 * Using different instruments to play powerful music. 
