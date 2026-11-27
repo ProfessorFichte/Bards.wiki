@@ -8,7 +8,7 @@
 * Rapiers have a Weapon Skill (Puncture) bound and Lyres and Lutes have some song-spells automatically bound on them.
 
 
-![Bard Spells](https://raw.githubusercontent.com/ProfessorFichte/Bards/1.21.1/.media/bard_spellbinding.png)
+![Bard Spells](https://raw.githubusercontent.com/ProfessorFichte/Bards/1.21.1/.media/images/bard_spellbinding.png)
 
 **What does the Bard do?:**
 * Using different instruments to play powerful music. 
